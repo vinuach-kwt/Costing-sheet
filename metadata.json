@@ -1,0 +1,8 @@
+{
+  "name": "Tender Costing and Currency Sheet",
+  "description": "A high-fidelity international costing spreadsheet and dynamic dashboard for tracking tenders, dynamic exchange rates, shipping/clearance expenses, and profit margins, powered by Gemini AI analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
